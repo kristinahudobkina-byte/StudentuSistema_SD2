@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StudentuSistema_SD2.vcxproj" />
+  <Project Path="StudentuSistema_Setup/StudentuSistema_Setup.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
